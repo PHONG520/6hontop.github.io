@@ -1,0 +1,16 @@
+{
+  "name": "lop6-learning-static",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Learning website with Node.js authentication and admin-only uploads; static GitHub Pages frontend supported with external API.",
+  "scripts": {
+    "start": "node server.js",
+    "preview": "node preview-server.js",
+    "server": "node server.js",
+    "check": "node --check app.js && node --check server.js && node --check preview-server.js",
+    "static": "node preview-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

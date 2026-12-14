@@ -1,0 +1,203 @@
+{
+  "version": 3,
+  "users": [
+    {
+      "id": "9b315192-33aa-432e-b166-b3578b3aa4ab",
+      "username": "6h on top",
+      "salt": "3991ed963685e23b258804b6fc00bb41",
+      "hash": "205087f6c762708cb592816691fd11486454a0eaf64003a0c0b4c12bc193464821cae76ca17da9f071cf3dcb17f6a4df90603e73caa3048580e5fa691e52fc38",
+      "role": "user",
+      "createdAt": "2026-12-14T11:35:42.062Z"
+    },
+    {
+      "id": "e34a3715-1ba2-4304-814a-e61bdd09db4f",
+      "username": "adminnguyennhuphong",
+      "salt": "61addda3ad15081922a7452dad702c9b",
+      "hash": "c695e249703569d47ded7cf0040461832e74bdb9512ecdf63b44e6057876e2c608591491c316b30a3e5952b5d91344ecbdb219d7447ad9ee1ae67ededef682a0",
+      "role": "admin",
+      "createdAt": "2026-12-14T11:35:42.062Z"
+    }
+  ],
+  "auditLog": [
+    {
+      "id": "cc060597-e146-44ee-9664-7508b59e7e36",
+      "at": "2026-12-14T11:41:36.966Z",
+      "actor": "adminnguyennhuphong",
+      "action": "login_success",
+      "target": "",
+      "detail": ""
+    },
+    {
+      "id": "57e16040-1e5f-4a0b-a46d-20ea7628d6c4",
+      "at": "2026-12-14T11:41:02.665Z",
+      "actor": "admnguyennhuphong",
+      "action": "login_failed",
+      "target": "",
+      "detail": ""
+    },
+    {
+      "id": "2729991a-62c0-4af4-9718-737c7bb12746",
+      "at": "2026-12-14T11:41:00.850Z",
+      "actor": "admnguyennhuphong",
+      "action": "login_failed",
+      "target": "",
+      "detail": ""
+    },
+    {
+      "id": "9dd07f47-f278-4338-8cbd-3ed6b210f098",
+      "at": "2026-12-14T11:40:26.431Z",
+      "actor": "6h on top",
+      "action": "login_success",
+      "target": "",
+      "detail": ""
+    }
+  ],
+  "subjects": [
+    {
+      "id": "toan",
+      "name": "Toán học",
+      "summary": "Số học và Hình học",
+      "textContent": "",
+      "subtopics": [
+        "Số học",
+        "Hình học"
+      ],
+      "files": [],
+      "createdAt": "2026-12-14T07:15:09.083217+00:00"
+    },
+    {
+      "id": "ngu-van",
+      "name": "Ngữ văn",
+      "summary": "Đọc hiểu, viết, nói và nghe",
+      "textContent": "",
+      "subtopics": [],
+      "files": [],
+      "createdAt": "2026-12-14T07:15:09.083217+00:00"
+    },
+    {
+      "id": "ngoai-ngu",
+      "name": "Ngoại ngữ",
+      "summary": "Từ vựng, ngữ pháp và giao tiếp",
+      "textContent": "",
+      "subtopics": [],
+      "files": [],
+      "createdAt": "2026-12-14T07:15:09.083217+00:00"
+    },
+    {
+      "id": "khtn",
+      "name": "Khoa học tự nhiên",
+      "summary": "Vật lý, Hóa học và Sinh học",
+      "textContent": "",
+      "subtopics": [
+        "Vật lý",
+        "Hóa học",
+        "Sinh học"
+      ],
+      "files": [],
+      "createdAt": "2026-12-14T07:15:09.083217+00:00"
+    },
+    {
+      "id": "lich-su-dia-ly",
+      "name": "Lịch sử và Địa lí",
+      "summary": "Kiến thức lịch sử và địa lí",
+      "textContent": "",
+      "subtopics": [
+        "Lịch sử",
+        "Địa lí"
+      ],
+      "files": [],
+      "createdAt": "2026-12-14T07:15:09.083217+00:00"
+    },
+    {
+      "id": "gdcd",
+      "name": "Giáo dục công dân",
+      "summary": "Đạo đức, pháp luật và kỹ năng sống",
+      "textContent": "",
+      "subtopics": [],
+      "files": [],
+      "createdAt": "2026-12-14T07:15:09.083217+00:00"
+    },
+    {
+      "id": "tin-hoc",
+      "name": "Tin học",
+      "summary": "Thông tin, dữ liệu và kỹ năng số",
+      "textContent": "",
+      "subtopics": [],
+      "files": [],
+      "createdAt": "2026-12-14T07:15:09.083217+00:00"
+    },
+    {
+      "id": "cong-nghe",
+      "name": "Công nghệ",
+      "summary": "Kỹ thuật và ứng dụng thực tế",
+      "textContent": "",
+      "subtopics": [],
+      "files": [],
+      "createdAt": "2026-12-14T07:15:09.083217+00:00"
+    },
+    {
+      "id": "am-nhac",
+      "name": "Âm nhạc",
+      "summary": "Âm nhạc và thực hành",
+      "textContent": "",
+      "subtopics": [],
+      "files": [],
+      "createdAt": "2026-12-14T07:15:09.083217+00:00"
+    },
+    {
+      "id": "my-thuat",
+      "name": "Mỹ thuật",
+      "summary": "Tạo hình, mỹ thuật và sáng tạo",
+      "textContent": "",
+      "subtopics": [],
+      "files": [],
+      "createdAt": "2026-12-14T07:15:09.083217+00:00"
+    },
+    {
+      "id": "gd-the-chat",
+      "name": "Giáo dục thể chất",
+      "summary": "Vận động và rèn luyện sức khỏe",
+      "textContent": "",
+      "subtopics": [],
+      "files": [],
+      "createdAt": "2026-12-14T07:15:09.083217+00:00"
+    },
+    {
+      "id": "hdtn-hn",
+      "name": "Hoạt động trải nghiệm, hướng nghiệp",
+      "summary": "Hoạt động trải nghiệm và hướng nghiệp",
+      "textContent": "",
+      "subtopics": [],
+      "files": [],
+      "createdAt": "2026-12-14T07:15:09.083217+00:00"
+    },
+    {
+      "id": "gd-dia-phuong",
+      "name": "Giáo dục địa phương",
+      "summary": "Kiến thức văn hóa và địa phương",
+      "textContent": "",
+      "subtopics": [],
+      "files": [],
+      "createdAt": "2026-12-14T07:15:09.083217+00:00"
+    }
+  ],
+  "quizzes": [],
+  "progress": {},
+  "notes": {},
+  "quizAttempts": {},
+  "sessions": [
+    {
+      "token": "3df076c1106733541eb23419429eef397fc1c6a295d860555663f46ecc553cbf",
+      "userId": "e34a3715-1ba2-4304-814a-e61bdd09db4f",
+      "expires": 1797853296966
+    }
+  ],
+  "settings": {
+    "rolloverDate": "2027-06-01",
+    "grade7Text": "",
+    "grade8Text": "",
+    "grade9Text": "",
+    "founderTikTok": ""
+  },
+  "createdAt": "2026-12-14T07:15:09.083217+00:00"
+}
